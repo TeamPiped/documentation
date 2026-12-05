@@ -259,3 +259,7 @@ Now restart Docker. To confirm everything worked as expected and your instance n
 More information about Docker and IPv6 can be found at https://docs.docker.com/config/daemon/ipv6/.
 
 Last but not least, the `Smart IPv6 Rotator` (credits to the Invidious team!) has to be set up. In order to do so, please follow the steps [at its GitHub repository](https://github.com/iv-org/smart-ipv6-rotator#how-to-setup-very-simple-tutorial) after installing the [required Python packages](https://github.com/iv-org/smart-ipv6-rotator#requirements). That's it, your Piped instance now periodically rotates its IPv6 address!
+
+## Public instances
+
+If your instance is public, see [Handling takedown notices](../takedown/) for record-keeping guidance and response templates.
